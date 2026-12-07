@@ -7,16 +7,9 @@ payload:
   - DOMAIN-SUFFIX,amazon.com
      
   - DOMAIN-SUFFIX,nytimes.com
-
-  # tiktok
-  - DOMAIN-SUFFIX,tiktok.com
-  - DOMAIN-KEYWORD,tiktokcdn
-  - DOMAIN-SUFFIX,tiktokcdn.com
-  - DOMAIN-SUFFIX,tiktokv.com
-  - DOMAIN-KEYWORD,tiktok
-  - DOMAIN-SUFFIX,tiktokw.us
-
   
+  # SIM IN US
+  - DOMAIN-SUFFIX,voice.google.com
   - DOMAIN-SUFFIX,talkatone.com
   - DOMAIN-SUFFIX,saily.com
 
@@ -30,6 +23,7 @@ payload:
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-KEYWORD,gemini
+  
   # 必须依赖的 Google 服务
   - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,gstatic.com
