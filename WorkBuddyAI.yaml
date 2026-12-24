@@ -1,0 +1,6 @@
+payload:
+  - PROCESS-NAME,WorkBuddyAI-app.exe
+  - PROCESS-NAME,WorkBuddyAI.exe
+  - DOMAIN-SUFFIX,workbuddy.ai
+  
+
