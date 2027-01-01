@@ -2,6 +2,9 @@ payload:
 
   # work 
   - DOMAIN-SUFFIX,cmegroup.com  
+  
+  # parsec 
+  - DOMAIN-SUFFIX,parsec.app
 
   
   # 红杏机场最新域名：
